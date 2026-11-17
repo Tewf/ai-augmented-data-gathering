@@ -131,3 +131,10 @@ path = "CHANGELOG.md"
 question = "changed together with checks/config.toml in 3 commits (75% of the rarer one's), from another folder: should they share a folder, or should one link to the other?"
 file = "b66e53814903"
 answer = "They stay apart: the changelog records each change of a tunable of checks/config.toml (`unlisted_as_concept`), so they change together by design."
+
+[[answer]]
+check = "co-change"
+path = "CHANGELOG.md"
+question = "changed together with checks/config.toml in 3 commits (75% of the rarer one's), from another folder: should they share a folder, or should one link to the other?"
+file = "1f0d133e819d"
+answer = "They stay apart: the changelog records each change of a tunable of checks/config.toml (`unlisted_as_concept`), so they change together by design."

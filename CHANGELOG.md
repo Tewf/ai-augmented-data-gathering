@@ -5,6 +5,11 @@ A pin move is recorded here, not in decisions/.
 
 ## Unreleased
 
+### Fixed
+
+- `skills/gather-data/SKILL.md`: the front-matter description is quoted. It held a colon and a space, which YAML reads as a new mapping,
+  so `quarto render` failed and the workflow Publish the site was red from 12 Nov. 2026 (issue #4). The wording is unchanged.
+
 ### Added
 
 - `skills/gather-data/SKILL.md`, the baseline as a skill an agent loads before it searches. It logs every result,

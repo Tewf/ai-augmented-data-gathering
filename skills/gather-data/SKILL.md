@@ -1,6 +1,6 @@
 ---
 name: gather-data
-description: Gather data for a task the way this repository measured it: log every result with the concepts it brings, leave a search string when it stops bringing new concepts, and stop only when the stopping estimator says the unseen part is small enough. Use whenever an agent searches (law, sources, clients, leads) and will write that nothing else applies.
+description: "Gather data for a task the way this repository measured it: log every result with the concepts it brings, leave a search string when it stops bringing new concepts, and stop only when the stopping estimator says the unseen part is small enough. Use whenever an agent searches (law, sources, clients, leads) and will write that nothing else applies."
 ---
 
 # Gather data: the skill an agent loads before it searches
